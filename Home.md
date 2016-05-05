@@ -4,5 +4,5 @@ A very simple project with solution file to demonstrate invoking unmanaged funct
 
 this application is for beginner
 
-please refer to introduction link for mode detail about project.
+please refer to [introduction page](https://github.com/agsoni/cppWrapper/wiki/cppWrapper-introduction) for mode detail about project.
 
